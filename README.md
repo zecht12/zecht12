@@ -1,4 +1,6 @@
-<img src="assets/LinkedIn_Profile%20Photo.jpeg" alt="Gilang Prima Ertansyah" width="160" align="right" />
+<p align="center">
+  <img src="assets/LinkedIn_Profile%20Photo.jpeg" alt="Gilang Prima Ertansyah" width="140" />
+</p>
 
 # Hi there, I'm Gilang Prima Ertansyah 👋
 
