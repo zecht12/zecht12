@@ -1,4 +1,4 @@
-<img src="assets/profile.jpg" alt="Gilang Prima Ertansyah" width="160" align="right" />
+<img src="assets/LinkedIn_Profile%20Photo.jpeg" alt="Gilang Prima Ertansyah" width="160" align="right" />
 
 # Hi there, I'm Gilang Prima Ertansyah 👋
 
@@ -43,7 +43,7 @@ A Laravel ERP with 15+ modules and permission-based access control: attendance, 
 
 | Login | Main Dashboard | OEE Dashboard |
 |---|---|---|
-| ![ERP login](assets/erp-login.jpg) | ![ERP dashboard](assets/erp-dashboard.jpg) | ![ERP OEE](assets/erp-oee.jpg) |
+| ![ERP login](assets/ERP%20IGI.png) | ![ERP dashboard](assets/ERP%20IGI%20Dashboard.png) | ![ERP OEE](assets/ERP%20IGI%20Menu.png) |
 
 ### 🛒 Kasir POS – Desktop Cashier Application *(sold to a client)*
 `Flutter` `Dart` `SQLite` `Figma`
@@ -57,9 +57,9 @@ An offline Windows cashier app for retail stores with Admin and Cashier roles.
 
 | Login | Dashboard |
 |---|---|
-| ![POS login](assets/kasir-login.jpg) | ![POS dashboard](assets/kasir-dashboard.jpg) |
+| ![POS login](assets/Kasir%20Login.png) | ![POS dashboard](assets/Kasir%20dashboard.png) |
 | **Edit Product** | **User Management** |
-| ![POS product](assets/kasir-barang.jpg) | ![POS users](assets/kasir-pengguna.jpg) |
+| ![POS product](assets/Kasir%20add%20barang.png) | ![POS users](assets/kasir%20pengguna.png) |
 
 ### 🎓 Web Alumni & Tracer Study
 `Laravel` `PHP` `Tailwind CSS` `MySQL` `Laravel Reverb`
@@ -74,7 +74,7 @@ An alumni platform for SD Kristen Widya Wacana X Kartasura, designed from 25+ Fi
 
 | Home | Login | Figma Design |
 |---|---|---|
-| ![Alumni home](assets/alumni-home.jpg) | ![Alumni login](assets/alumni-login.jpg) | ![Alumni Figma](assets/alumni-figma.jpg) |
+| ![Alumni home](assets/IKAWIWAKARA%20TRACER%20STUDY%20DASHBOARD.png) | ![Alumni login](assets/IKAWIWAKARA%20TRACER%20STUDY%20LOGIN.png) | ![Alumni Figma](assets/IKAWIWAKARA%20TRACER%20STUDY%20UIUX.png) |
 
 ## Other Projects
 
